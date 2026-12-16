@@ -3,7 +3,7 @@
   "control_ids": [
     "IAM-02"
   ],
-  "collected_at": "2026-12-16T01:45:14Z",
+  "collected_at": "2026-12-16T16:29:33Z",
   "source": "okta",
   "metrics": {
     "mfa_enforced_pct": 99.6,
